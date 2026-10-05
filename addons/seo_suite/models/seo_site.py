@@ -108,11 +108,11 @@ class SeoSite(models.Model):
              "against in the audit report: score, content depth, technical "
              "health, backlinks and AI visibility side by side.")
     competitor_count = fields.Integer(
-        compute="_compute_competitor_count", string="Competitors")
+        compute="_compute_competitor_count", string="Competitor count")
     cannibalization_ids = fields.One2many(
         "seo.cannibalization", "site_id", string="Cannibalized queries")
     cannibalization_count = fields.Integer(
-        compute="_compute_insight_counts", string="Cannibalized queries")
+        compute="_compute_insight_counts", string="Cannibalized query count")
     cannibalization_date = fields.Datetime(
         string="Cannibalization checked on", readonly=True)
     link_suggestion_ids = fields.One2many(
