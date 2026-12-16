@@ -1,0 +1,3 @@
+[mcp_servers.seo-suite]
+command = "python"
+args = ["mcp/server.py"]
